@@ -1,0 +1,14 @@
+test_all_invalid_lines_returns_failed (test_incidents.IncidentAndContractTests) ... ok
+test_conflicting_value_for_same_key_reported (test_incidents.IncidentAndContractTests) ... ok
+test_db01_invalid_lines_reported_and_not_success (test_incidents.IncidentAndContractTests) ... ok
+test_duplicate_record_does_not_increase_total (test_incidents.IncidentAndContractTests) ... ok
+test_retry_allowed_after_failed_or_partial_job (test_incidents.IncidentAndContractTests) ... ok
+test_same_external_id_different_sources_allowed (test_incidents.IncidentAndContractTests) ... ok
+test_import (test_smoke.ImportTests) ... ok
+test_repeat (test_smoke.ImportTests) ... ok
+test_separate_sources (test_smoke.ImportTests) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.002s
+
+OK
